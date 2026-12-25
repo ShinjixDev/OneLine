@@ -1,0 +1,43 @@
+﻿LICENZA D'USO
+OneLine - Copyright (c) 2026 Alessandro Cavallari. Tutti i diritti riservati.
+
+OneLine è gratuito, ma non è open source: i diritti restano dell'autore.
+
+Puoi:
+- installarlo e usarlo gratis, su quanti PC vuoi, a casa e al lavoro;
+- dare ad altri il programma di installazione originale, gratis e senza modifiche, insieme a questa licenza.
+
+Senza il permesso scritto dell'autore non puoi:
+- modificarlo, o distribuire versioni modificate o programmi derivati da OneLine;
+- venderlo, noleggiarlo, farti pagare per distribuirlo o includerlo in prodotti o servizi a pagamento;
+- pubblicarlo con un altro nome o presentarlo come tuo;
+- decompilarlo o ricavarne il codice, salvo i casi in cui la legge lo consente comunque.
+
+Se non rispetti queste condizioni perdi il diritto di usarlo. Le versioni future possono avere una licenza diversa.
+
+I componenti di altri autori elencati in "Componenti di terze parti.txt" mantengono la loro licenza, e questi limiti non valgono per loro.
+
+OneLine è fornito "così com'è", senza garanzie di alcun tipo. Lo usi a tuo rischio: nei limiti consentiti dalla legge, l'autore non risponde di danni, perdite di dati o malfunzionamenti. Restano validi i diritti che la legge non permette di escludere.
+
+------------------------------------------------------------
+
+LICENCE
+OneLine - Copyright (c) 2026 Alessandro Cavallari. All rights reserved.
+
+OneLine is free of charge, but it is not open source: all rights remain with the author.
+
+You may:
+- install and use it for free, on as many PCs as you like, at home and at work;
+- give others the original installer, free of charge and unmodified, together with this licence.
+
+Without the author's written permission you may not:
+- modify it, or distribute modified versions or programs derived from OneLine;
+- sell it, rent it, charge for distributing it or include it in paid products or services;
+- publish it under another name or present it as your own;
+- decompile it or extract its code, except where the law allows it regardless.
+
+If you do not follow these terms, you lose the right to use it. Future versions may have a different licence.
+
+The components by other authors listed in "Componenti di terze parti.txt" keep their own licences, and these limits do not apply to them.
+
+OneLine is provided "as is", without warranty of any kind. You use it at your own risk: to the extent permitted by law, the author is not liable for damage, data loss or malfunctions. Rights that cannot be excluded by law still apply.
