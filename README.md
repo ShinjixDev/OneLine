@@ -2,7 +2,7 @@
 
 # OneLine
 
-**All-in-one PC toolkit for Windows, free:** GPU tuning, network monitoring, cleanup, a PC change diary, an in-game overlay, a desktop island and program updates. Turn off the modules you don't need.
+**All-in-one PC toolkit for Windows, free:** GPU tuning, network monitoring, cleanup, a PC change diary, an in-game overlay, a desktop island, program updates and disk health. Turn off the modules you don't need.
 
 ## Download
 Get the installer from the [latest release](https://github.com/ShinjixDev/OneLine/releases/latest). It is available in English and Italian. After that, OneLine tells you when a new version is out and installs it with one click.
@@ -48,12 +48,18 @@ Get the installer from the [latest release](https://github.com/ShinjixDev/OneLin
 - Lets you update one program or all of them, skip a version, or ignore a program.
 - Optional automatic updates (off by default) run one at a time, never while you play or while the program's window is open. Programs it can't check are updated by hand only.
 
+### DiskLine: disk health
+- Shows temperature, life left, data written, power-on hours and errors for SSDs and hard drives.
+- Warns you only when there is a real problem, such as overheating, a worn-out SSD or new errors. It never checks while you play.
+- Only reads from the disks: it never writes to them, runs tests or changes their settings.
+
 ## Good to know
 - **SmartScreen:** the installer isn't digitally signed, so Windows may show a warning.
 - **Speed test data:** about 400 MB at 300 Mb/s, 2 GB at 1 Gb/s, 5 GB at 5 Gb/s.
 - **Requirements:** 64-bit Windows 10 (1809 or later) or Windows 11. OneLine always runs as administrator.
 - **VoltLine:** full support on desktop RTX and GTX 16 cards, partial on older cards and laptops. Don't use it with MSI Afterburner or GPU Tweak. Unstable settings can crash games or the PC.
 - **FPS:** DirectX 9–12 only, not Vulkan or OpenGL.
+- **Disk health:** some disks and USB adapters don't provide all the data. A disk can fail without warning, so keep backups.
 - **Cleanup:** cleaned files are deleted permanently.
 - **Privacy:** no data is sent to the author. NetLine contacts Cloudflare, Google, ipinfo.io and, when comparing DNS servers, Quad9; WinGetLine uses winget's online sources. OneLine checks GitHub for updates once a day; you can turn this off.
 - **Languages and themes:** English and Italian; light, dark and OLED.
