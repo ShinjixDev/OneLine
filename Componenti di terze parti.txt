@@ -13,7 +13,7 @@ OneLine contiene questi componenti di altri autori. / OneLine includes these com
    https://github.com/microsoft/perfview
 
 Non fanno parte di OneLine, ma vengono usati se presenti sul PC / Not part of OneLine, but used if present on the PC:
-nvml.dll e nvapi64.dll (driver NVIDIA), winget (Microsoft).
+nvml.dll e nvapi64.dll (driver NVIDIA), atiadlxx.dll (driver AMD), winget (Microsoft).
 
 ------------------------------------------------------------
 LICENZA MIT / MIT LICENSE

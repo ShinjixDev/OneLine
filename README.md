@@ -36,6 +36,7 @@ Get the installer from the [latest release](https://github.com/ShinjixDev/OneLin
 
 ### OverLine: in-game overlay
 - Shows FPS, frametime, ping, CPU, RAM, VRAM, and GPU load, temperature, clock and power.
+- Reads NVIDIA and AMD cards.
 - Appears automatically in full-screen games, or with **Alt+Shift+O**.
 - Doesn't modify the game's files or memory.
 
@@ -58,6 +59,7 @@ Get the installer from the [latest release](https://github.com/ShinjixDev/OneLin
 - **Speed test data:** about 400 MB at 300 Mb/s, 2 GB at 1 Gb/s, 5 GB at 5 Gb/s.
 - **Requirements:** 64-bit Windows 10 (1809 or later) or Windows 11. OneLine always runs as administrator.
 - **VoltLine:** full support on desktop RTX and GTX 16 cards, partial on older cards and laptops. Don't use it with MSI Afterburner or GPU Tweak. Unstable settings can crash games or the PC.
+- **AMD cards:** monitoring only, and new. So far it has been checked on an RX 6900 XT; other models may not report everything.
 - **FPS:** DirectX 9–12 only, not Vulkan or OpenGL.
 - **Disk health:** some disks and USB adapters don't provide all the data. A disk can fail without warning, so keep backups.
 - **Cleanup:** cleaned files are deleted permanently.
