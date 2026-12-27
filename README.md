@@ -36,7 +36,7 @@ Get the installer from the [latest release](https://github.com/ShinjixDev/OneLin
 
 ### OverLine: in-game overlay
 - Shows FPS, frametime, ping, CPU, RAM, VRAM, and GPU load, temperature, clock and power.
-- Reads NVIDIA and AMD cards.
+- Reads NVIDIA and AMD cards, and optionally the processor temperature.
 - Appears automatically in full-screen games, or with **Alt+Shift+O**.
 - Doesn't modify the game's files or memory.
 
@@ -60,10 +60,11 @@ Get the installer from the [latest release](https://github.com/ShinjixDev/OneLin
 - **Requirements:** 64-bit Windows 10 (1809 or later) or Windows 11. OneLine always runs as administrator.
 - **VoltLine:** full support on desktop RTX and GTX 16 cards, partial on older cards and laptops. Don't use it with MSI Afterburner or GPU Tweak. Unstable settings can crash games or the PC.
 - **AMD cards:** monitoring only, and new. So far it has been checked on an RX 6900 XT; other models may not report everything.
+- **Processor temperature:** optional and off by default. Turning it on in Settings downloads and installs [PawnIO](https://pawnio.eu), a driver by another author; OneLine only uses it to read. Turning it off, or uninstalling OneLine, removes it unless it was already on the PC. FACEIT's anti-cheat may block it. Tested on an Intel Core i5-14400F; AMD Ryzen support hasn't been tested yet.
 - **FPS:** DirectX 9–12 only, not Vulkan or OpenGL.
 - **Disk health:** some disks and USB adapters don't provide all the data. A disk can fail without warning, so keep backups.
 - **Cleanup:** cleaned files are deleted permanently.
-- **Privacy:** no data is sent to the author. NetLine contacts Cloudflare, Google, ipinfo.io and, when comparing DNS servers, Quad9; WinGetLine uses winget's online sources. OneLine checks GitHub for updates once a day; you can turn this off.
+- **Privacy:** no data is sent to the author. NetLine contacts Cloudflare, Google, ipinfo.io and, when comparing DNS servers, Quad9; WinGetLine uses winget's online sources. OneLine checks GitHub for updates once a day; you can turn this off. PawnIO is downloaded from GitHub only if you turn on the processor temperature.
 - **Languages and themes:** English and Italian; light, dark and OLED.
 
 ## Licence

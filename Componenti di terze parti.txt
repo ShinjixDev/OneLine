@@ -12,8 +12,13 @@ OneLine contiene questi componenti di altri autori. / OneLine includes these com
    Copyright (c) Microsoft Corporation. Licenza / License: MIT
    https://github.com/microsoft/perfview
 
+3. PawnIO.Modules, IntelMSR.bin e AMDFamily17.bin 0.2.12 (temperatura del processore / processor temperature)
+   Copyright (c) namazso. Licenza / License: LGPL-2.1-or-later, inclusi senza modifiche / included unmodified
+   Testo della licenza / Licence text: "Licenza LGPL-2.1.txt". Sorgenti / Source code: https://github.com/namazso/PawnIO.Modules
+
 Non fanno parte di OneLine, ma vengono usati se presenti sul PC / Not part of OneLine, but used if present on the PC:
-nvml.dll e nvapi64.dll (driver NVIDIA), atiadlxx.dll (driver AMD), winget (Microsoft).
+nvml.dll e nvapi64.dll (driver NVIDIA), atiadlxx.dll (driver AMD), winget (Microsoft),
+PawnIO (namazso, https://pawnio.eu), scaricato solo se accendi l'interruttore / downloaded only if you turn the switch on.
 
 ------------------------------------------------------------
 LICENZA MIT / MIT LICENSE
