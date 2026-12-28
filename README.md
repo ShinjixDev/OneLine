@@ -2,20 +2,42 @@
 
 # OneLine
 
-**All-in-one PC toolkit for Windows, free:** GPU tuning, network monitoring, cleanup, a PC change diary, an in-game overlay, a desktop island, program updates and disk health. Turn off the modules you don't need.
+**English** · [Italiano](README.it.md)
 
-## Download
-Get the installer from the [latest release](https://github.com/ShinjixDev/OneLine/releases/latest). It is available in English and Italian. After that, OneLine tells you when a new version is out and installs it with one click.
+Free all-in-one PC toolkit for Windows: GPU tuning, network monitoring, cleanup, a PC change diary, an in-game overlay, a desktop island, program updates and disk health. Turn off the modules you don't need.
 
-## Modules
+**[Download the latest version](https://github.com/ShinjixDev/OneLine/releases/latest)** · 64-bit Windows 10 (1809 or later) or Windows 11 · English and Italian
+
+![OneLine's Home page with temperatures, ping, free space and a card for each module](images/en/home.png)
+
+| VoltLine: GPU tuning | NetLine: network |
+|:---:|:---:|
+| <img src="images/en/voltline.png" width="410" alt="VoltLine with profiles, voltage curve and fan curve"> | <img src="images/en/netline.png" width="410" alt="NetLine with the ping chart and connection details"> |
+| **CleanLine: cleanup** | **TimeLine: what changed** |
+| <img src="images/en/cleanline.png" width="410" alt="CleanLine with the space found in each category"> | <img src="images/en/timeline.png" width="410" alt="TimeLine pointing to a driver as the cause of an FPS drop"> |
+| **OverLine: in-game overlay** | **DynamicLine: desktop island** |
+| <img src="images/en/overline.png" width="410" alt="OverLine with the overlay preview and its options"> | <img src="images/en/dynamicline.png" width="410" alt="The island in three forms: small, with an alert, and open with music"> |
+| **WinGetLine: program updates** | **DiskLine: disk health** |
+| <img src="images/en/wingetline.png" width="410" alt="WinGetLine with the list of programs to update"> | <img src="images/en/diskline.png" width="410" alt="DiskLine with a disk's temperature, life left and data written"> |
+
+<sub>Screenshots use sample data. Click one to enlarge it.</sub>
+
+- [What it does](#what-it-does)
+- [Install](#install)
+- [First steps](#first-steps)
+- [Privacy](#privacy)
+- [Updates and safety](#updates-and-safety)
+- [Known limits](#known-limits)
+- [FAQ](#faq)
+- [Licence and third-party components](#licence-and-third-party-components)
+
+## What it does
 
 ### VoltLine: GPU tuning (NVIDIA only)
 - Shows temperature, clocks, voltage, power, memory and fan speed.
 - Creates profiles with power limit, max clock, core and memory offsets, FPS limit and fan curve.
 - Switches profile when a chosen game starts, then switches back.
 - Imports GPU Tweak III profiles.
-- Puts new profiles on a 10-minute trial, returns to factory settings after a crash, and runs the fans at 100% above 85 °C.
-- Reconnects to the card after a graphics driver reset and applies your tested profile again. After a second reset within 30 minutes, it goes back to factory settings.
 
 ### NetLine: network
 - Tracks ping, jitter, packet loss and traffic per program.
@@ -26,7 +48,7 @@ Get the installer from the [latest release](https://github.com/ShinjixDev/OneLin
 ### CleanLine: cleanup and uninstall
 - Removes temporary files, update leftovers, crash dumps, and shader and launcher caches, with a file preview.
 - Offers Quick, Full and Game profiles, plus optional scheduled cleanup.
-- Uninstalls programs, then shows what was left behind. You choose what to remove: files go to the Recycle Bin and registry keys are backed up first.
+- Uninstalls programs, then shows what was left behind. You choose what to remove.
 - Manages the programs that start with Windows.
 
 ### TimeLine: what changed on your PC
@@ -47,27 +69,93 @@ Get the installer from the [latest release](https://github.com/ShinjixDev/OneLin
 ### WinGetLine: program updates
 - Finds and installs updates through winget, Windows' package manager.
 - Lets you update one program or all of them, skip a version, or ignore a program.
-- Optional automatic updates (off by default) run one at a time, never while you play or while the program's window is open. Programs it can't check are updated by hand only.
+- Optional automatic updates (off by default) run one at a time, never while you play or while the program's window is open.
 
 ### DiskLine: disk health
 - Shows temperature, life left, data written, power-on hours and errors for SSDs and hard drives.
-- Warns you only when there is a real problem, such as overheating, a worn-out SSD or new errors. It never checks while you play.
+- Warns you only when there is a real problem, such as overheating, a worn-out SSD or new errors.
 - Only reads from the disks: it never writes to them, runs tests or changes their settings.
 
-## Good to know
-- **SmartScreen:** the installer isn't digitally signed, so Windows may show a warning.
-- **Speed test data:** about 400 MB at 300 Mb/s, 2 GB at 1 Gb/s, 5 GB at 5 Gb/s.
-- **Requirements:** 64-bit Windows 10 (1809 or later) or Windows 11. OneLine always runs as administrator.
+### The rest
+- Light, dark and OLED themes.
+- Backup of settings and profiles in a single file.
+- Modules you turn off use no resources.
+
+## Install
+
+1. Open the [latest release](https://github.com/ShinjixDev/OneLine/releases/latest) and download `OneLine-Setup-<version>.exe`.
+2. Run it. The installer isn't digitally signed for Windows, so SmartScreen may show a warning: choose **More info**, then **Run anyway**.
+3. On first start, choose which modules to use. You can change them later in Settings.
+
+`OneLine-update.json` is used by the automatic updates: you don't need to download it. The SHA-256 of the installer is in the notes of each release.
+
+OneLine always runs as administrator, because it needs those rights to tune the card, read FPS and change the DNS. To remove it, use **Settings > Apps** in Windows.
+
+## First steps
+
+| To | Do this |
+|---|---|
+| Turn modules on or off | Settings > Modules |
+| Start OneLine with Windows | Settings > Startup |
+| Create a GPU profile | VoltLine > New profile, then Apply |
+| Switch profile with a game | VoltLine > ⚙ > Games |
+| See your game's ping | NetLine > Game, with the game open |
+| Free up space | CleanLine > Analyze, check the list, then Clean |
+| Uninstall a program and its leftovers | CleanLine > Programs |
+| Show or hide the overlay | Alt+Shift+O |
+| See the processor temperature | Settings > Sensors > Processor temperature |
+| Update every program | WinGetLine > Update all |
+
+## Privacy
+
+- No data is sent to the author. There are no accounts and no ads.
+- TimeLine's diary, game sessions and settings stay on your PC.
+- **NetLine** contacts Cloudflare and Google for ping, Cloudflare for the speed test, ipinfo.io for the location of the game's server and, when comparing DNS servers, Quad9.
+- **WinGetLine** uses winget's online sources.
+- **OneLine** checks GitHub for updates once a day; you can turn this off.
+- **PawnIO** is downloaded from GitHub only if you turn on the processor temperature.
+
+## Updates and safety
+
+OneLine looks for a new version once a day, never during a game, and installs nothing until you click. Before installing, it checks that the update is signed by the author and that the file matches.
+
+- **GPU:** new profiles go on a 10-minute trial. After a crash the card returns to factory settings, and above 85 °C the fans run at 100%. If the graphics driver resets, your tested profile is applied again; after a second reset within 30 minutes, the card goes back to factory settings.
+- **Cleanup:** it only works in the listed folders and skips files in use. Cleaned files are deleted permanently.
+- **Uninstall leftovers:** files go to the Recycle Bin and registry keys are backed up first.
+- **Firewall:** Gaming Mode's rules are removed when you stop playing or close OneLine.
+
+## Known limits
+
 - **VoltLine:** full support on desktop RTX and GTX 16 cards, partial on older cards and laptops. Don't use it with MSI Afterburner or GPU Tweak. Unstable settings can crash games or the PC.
 - **AMD cards:** monitoring only, and new. So far it has been checked on an RX 6900 XT; other models may not report everything.
-- **Processor temperature:** optional and off by default. Turning it on in Settings downloads and installs [PawnIO](https://pawnio.eu), a driver by another author; OneLine only uses it to read. Turning it off, or uninstalling OneLine, removes it unless it was already on the PC. FACEIT's anti-cheat may block it. Tested on an Intel Core i5-14400F; AMD Ryzen support hasn't been tested yet.
 - **FPS:** DirectX 9–12 only, not Vulkan or OpenGL.
+- **Processor temperature:** tested on an Intel Core i5-14400F. AMD Ryzen support hasn't been tested yet.
 - **Disk health:** some disks and USB adapters don't provide all the data. A disk can fail without warning, so keep backups.
-- **Cleanup:** cleaned files are deleted permanently.
-- **Privacy:** no data is sent to the author. NetLine contacts Cloudflare, Google, ipinfo.io and, when comparing DNS servers, Quad9; WinGetLine uses winget's online sources. OneLine checks GitHub for updates once a day; you can turn this off. PawnIO is downloaded from GitHub only if you turn on the processor temperature.
-- **Languages and themes:** English and Italian; light, dark and OLED.
+- **Speed test:** it uses real data, about 400 MB at 300 Mb/s, 2 GB at 1 Gb/s and 5 GB at 5 Gb/s.
 
-## Licence
-OneLine is free to use and share unmodified, but it is not open source. Selling it, modifying it or publishing it under another name is not allowed. Read the [full licence](LICENSE.txt) and the list of [third-party components](Componenti%20di%20terze%20parti.txt).
+## FAQ
+
+**Why does Windows show a warning when I open the installer?**
+The installer doesn't have a paid digital certificate, so SmartScreen doesn't recognise it. You can compare its SHA-256 with the one in the release notes.
+
+**Is the overlay safe with anti-cheat?**
+OverLine doesn't touch the game's files or memory: it reads FPS from Windows. No program can speak for every anti-cheat, though.
+
+**What is PawnIO?**
+A free [driver](https://pawnio.eu) by another author that gives access to the processor's sensors. Windows doesn't provide that temperature to programs. It is off by default and OneLine only uses it to read. Turning the switch off, or uninstalling OneLine, removes it, unless it was already on the PC. If you play on FACEIT, don't turn it on: its anti-cheat may block it.
+
+**Something doesn't work. What should I do?**
+[Report it](https://github.com/ShinjixDev/OneLine/issues) with your OneLine and Windows versions and your graphics card. In Settings, **Open the data folder** takes you to `errori.log`, if there is one: it helps find the cause. Read it before sharing it, because it can contain folder names from your PC.
+
+**Where is the source code?**
+OneLine isn't open source: only the installer is published here.
+
+## Licence and third-party components
+
+OneLine is free to use and share unmodified. Selling it, modifying it or publishing it under another name is not allowed. Read the [full licence](LICENSE.txt).
+
+It includes [.NET](https://github.com/dotnet/runtime) and [TraceEvent](https://github.com/microsoft/perfview) (MIT), and two [PawnIO modules](https://github.com/namazso/PawnIO.Modules) ([LGPL 2.1 or later](Licenza%20LGPL-2.1.txt)). Details are in the [list of components](Componenti%20di%20terze%20parti.txt).
+
+OneLine is an independent project, not affiliated with NVIDIA, AMD, Intel, Microsoft or the other companies mentioned. Trademarks belong to their owners.
 
 Copyright © 2026 Alessandro Cavallari
