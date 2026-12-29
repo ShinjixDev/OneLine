@@ -84,6 +84,7 @@ Free all-in-one PC toolkit for Windows: GPU tuning, network monitoring, cleanup,
 - Marks your favorite devices with a star and checks their identity, not just their name.
 - **Favorites only** ignores every other device on the network and stays hidden from them.
 - Shows a QR code to get SendLine Mobile and another to pair your phone.
+- If SendLine Mobile is closed, the transfer waits and starts when you open it.
 - Works on your local network, without accounts or cloud.
 - To send, drag files onto the island or into SendLine's page and choose a device.
 - Nothing is saved until you accept, and existing files are never overwritten.
@@ -117,7 +118,7 @@ OneLine always runs as administrator, because it needs those rights to tune the 
 | Show or hide the overlay | Alt+Shift+O |
 | See the processor temperature | Settings > Sensors > Processor temperature |
 | Pair an Android phone | SendLine > Pair phone, then scan the code with SendLine Mobile |
-| Send files to a phone | Open SendLine Mobile or LocalSend on the phone, drag the files onto the island and choose the phone |
+| Send files to a phone | Drag the files onto the island and choose the phone, then open SendLine Mobile. With LocalSend, open it first |
 | Receive files | Keep SendLine on, send from the other device, then Accept |
 | Update every program | WinGetLine > Update all |
 
@@ -148,7 +149,7 @@ OneLine looks for a new version once a day, never during a game, and installs no
 - **FPS:** DirectX 9–12 only, not Vulkan or OpenGL.
 - **Processor temperature:** tested on an Intel Core i5-14400F. AMD Ryzen support hasn't been tested yet.
 - **Disk health:** some disks and USB adapters don't provide all the data. A disk can fail without warning, so keep backups.
-- **SendLine:** both devices must be on the same network, and guest networks often block it. Close LocalSend on this PC while you use it. Devices that ask for a PIN aren't supported. SendLine Mobile is Android only and receives while it is open.
+- **SendLine:** both devices must be on the same network, and guest networks often block it. Close LocalSend on this PC while you use it. Devices that ask for a PIN aren't supported. SendLine Mobile is Android only and receives while it is open; waiting transfers are lost if you close OneLine.
 - **Speed test:** it uses real data, about 400 MB at 300 Mb/s, 2 GB at 1 Gb/s and 5 GB at 5 Gb/s.
 
 ## FAQ

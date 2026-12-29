@@ -84,6 +84,7 @@ Tanti strumenti per il PC in un solo programma gratuito per Windows: scheda vide
 - Segna i dispositivi preferiti con una stella e ne controlla l'identità, non solo il nome.
 - **Solo preferiti** ignora tutti gli altri dispositivi della rete e non si fa trovare da loro.
 - Mostra un codice QR per scaricare SendLine Mobile e un altro per abbinare il telefono.
+- Se SendLine Mobile è chiusa, l'invio resta in attesa e parte quando la apri.
 - Funziona nella rete di casa, senza account e senza cloud.
 - Per inviare, trascina i file sull'isola o nella pagina di SendLine e scegli il dispositivo.
 - Niente viene salvato finché non accetti, e i file che hai già non vengono mai sovrascritti.
@@ -117,7 +118,7 @@ OneLine parte sempre come amministratore: gli serve per regolare la scheda video
 | Mostrare o nascondere l'overlay | Alt+Shift+O |
 | Vedere la temperatura del processore | Impostazioni > Sensori > Temperatura del processore |
 | Abbinare un telefono Android | SendLine > Abbina telefono, poi inquadra il codice con SendLine Mobile |
-| Inviare file al telefono | Apri SendLine Mobile o LocalSend sul telefono, trascina i file sull'isola e scegli il telefono |
+| Inviare file al telefono | Trascina i file sull'isola e scegli il telefono, poi apri SendLine Mobile. Con LocalSend, aprilo prima |
 | Ricevere file | Tieni acceso SendLine, invia dall'altro dispositivo, poi Accetta |
 | Aggiornare tutti i programmi | WinGetLine > Aggiorna tutti |
 
@@ -148,7 +149,7 @@ OneLine cerca una nuova versione una volta al giorno, mai durante un gioco, e no
 - **FPS:** solo DirectX 9–12, non Vulkan o OpenGL.
 - **Temperatura del processore:** provata su un Intel Core i5-14400F. Il supporto per AMD Ryzen non è ancora stato provato.
 - **Salute dei dischi:** alcuni dischi e adattatori USB non danno tutti i dati. Un disco può rompersi senza preavviso: tieni sempre un backup.
-- **SendLine:** i due dispositivi devono essere sulla stessa rete, e le reti per ospiti spesso lo bloccano. Mentre lo usi chiudi LocalSend su questo PC. I dispositivi che chiedono un PIN non sono supportati. SendLine Mobile è solo per Android e riceve mentre è aperta.
+- **SendLine:** i due dispositivi devono essere sulla stessa rete, e le reti per ospiti spesso lo bloccano. Mentre lo usi chiudi LocalSend su questo PC. I dispositivi che chiedono un PIN non sono supportati. SendLine Mobile è solo per Android e riceve mentre è aperta; gli invii in attesa si perdono se chiudi OneLine.
 - **Test di velocità:** consuma dati veri, circa 400 MB a 300 Mb/s, 2 GB a 1 Gb/s e 5 GB a 5 Gb/s.
 
 ## Domande frequenti
