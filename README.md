@@ -8,7 +8,7 @@ Free all-in-one PC toolkit for Windows: GPU tuning, network monitoring, cleanup,
 
 **[Download the latest version](https://github.com/ShinjixDev/OneLine/releases/latest)** · 64-bit Windows 10 (1809 or later) or Windows 11 · English and Italian
 
-![OneLine's Home page with temperatures, ping, free space and a card for each module](images/en/home.png)
+![OneLine's Home page with temperatures, memory, free space, ping and a card for each module](images/en/home.png)
 
 | VoltLine: GPU tuning | NetLine: network |
 |:---:|:---:|
@@ -98,7 +98,7 @@ Free all-in-one PC toolkit for Windows: GPU tuning, network monitoring, cleanup,
 
 1. Open the [latest release](https://github.com/ShinjixDev/OneLine/releases/latest) and download `OneLine-Setup-<version>.exe`.
 2. Run it. The installer isn't digitally signed for Windows, so SmartScreen may show a warning: choose **More info**, then **Run anyway**.
-3. On first start, choose which modules to use. You can change them later in Settings.
+3. On first start, choose which modules to use. You can change them later in General settings.
 
 `OneLine-update.json` is used by the automatic updates: you don't need to download it. The SHA-256 of the installer is in the notes of each release.
 
@@ -108,15 +108,15 @@ OneLine always runs as administrator, because it needs those rights to tune the 
 
 | To | Do this |
 |---|---|
-| Turn modules on or off | Settings > Modules |
-| Start OneLine with Windows | Settings > Startup |
+| Turn modules on or off | General settings > Modules |
+| Start OneLine with Windows | General settings > Startup |
 | Create a GPU profile | VoltLine > New profile, then Apply |
 | Switch profile with a game | VoltLine > ⚙ > Games |
 | See your game's ping | NetLine > Game, with the game open |
 | Free up space | CleanLine > Analyze, check the list, then Clean |
 | Uninstall a program and its leftovers | CleanLine > Programs |
 | Show or hide the overlay | Alt+Shift+O |
-| See the processor temperature | Settings > Sensors > Processor temperature |
+| See the processor temperature | General settings > Sensors > Processor temperature |
 | Pair an Android phone | SendLine > Pair phone, then scan the code with SendLine Mobile |
 | Send files to a phone | Drag the files onto the island and choose the phone, then open SendLine Mobile. With LocalSend, open it first |
 | Receive files | Keep SendLine on, send from the other device, then Accept |
@@ -164,7 +164,7 @@ OverLine doesn't touch the game's files or memory: it reads FPS from Windows. No
 A free [driver](https://pawnio.eu) by another author that gives access to the processor's sensors. Windows doesn't provide that temperature to programs. It is off by default and OneLine only uses it to read. Turning the switch off, or uninstalling OneLine, removes it, unless it was already on the PC. If you play on FACEIT, don't turn it on: its anti-cheat may block it.
 
 **Something doesn't work. What should I do?**
-[Report it](https://github.com/ShinjixDev/OneLine/issues) with your OneLine and Windows versions and your graphics card. In Settings, **Open the data folder** takes you to `errori.log`, if there is one: it helps find the cause. Read it before sharing it, because it can contain folder names from your PC.
+[Report it](https://github.com/ShinjixDev/OneLine/issues) with your OneLine and Windows versions and your graphics card. In General settings, **Open the data folder** takes you to `errori.log`, if there is one: it helps find the cause. Read it before sharing it, because it can contain folder names from your PC.
 
 **Where is the source code?**
 OneLine isn't open source: only the installer is published here.
