@@ -4,7 +4,7 @@
 
 [English](README.md) · **Italiano**
 
-Tanti strumenti per il PC in un solo programma gratuito per Windows: scheda video, rete, pulizia, diario dei cambiamenti, overlay nei giochi, isola sul desktop, aggiornamento dei programmi e salute dei dischi. I moduli che non ti servono si spengono.
+Tanti strumenti per il PC in un solo programma gratuito per Windows: scheda video, rete, pulizia, diario dei cambiamenti, overlay nei giochi, isola sul desktop, aggiornamento dei programmi, salute dei dischi e invio di file ai dispositivi vicini. I moduli che non ti servono si spengono.
 
 **[Scarica l'ultima versione](https://github.com/ShinjixDev/OneLine/releases/latest)** · Windows 10 (1809 o successivo) o Windows 11 a 64 bit · Italiano e inglese
 
@@ -19,6 +19,8 @@ Tanti strumenti per il PC in un solo programma gratuito per Windows: scheda vide
 | <img src="images/it/overline.png" width="410" alt="OverLine con l'anteprima dell'overlay e le sue opzioni"> | <img src="images/it/dynamicline.png" width="410" alt="L'isola in tre forme: piccola, con un avviso e aperta con la musica"> |
 | **WinGetLine: aggiornamenti** | **DiskLine: salute dei dischi** |
 | <img src="images/it/wingetline.png" width="410" alt="WinGetLine con l'elenco dei programmi da aggiornare"> | <img src="images/it/diskline.png" width="410" alt="DiskLine con temperatura, vita rimanente e dati scritti di un disco"> |
+| **SendLine: invio di file** | **Inviare dall'isola** |
+| <img src="images/it/sendline.png" width="410" alt="SendLine con due file da inviare, i dispositivi vicini e gli ultimi trasferimenti"> | <img src="images/it/isola-file.png" width="410" alt="L'isola: lascia qui i file, accetta una richiesta, scegli a chi inviare"> |
 
 <sub>Le schermate usano dati di esempio. Cliccane una per ingrandirla.</sub>
 
@@ -64,6 +66,7 @@ Tanti strumenti per il PC in un solo programma gratuito per Windows: scheda vide
 
 ### DynamicLine: isola sul desktop
 - Mostra i comandi della musica, il volume, un mixer per ogni programma, un timer, la batteria e gli avvisi degli altri moduli.
+- Ci puoi trascinare sopra i file per inviarli con SendLine, e accettare o rifiutare quelli in arrivo.
 - Si nasconde quando un gioco o un video è a schermo intero.
 
 ### WinGetLine: aggiornamento dei programmi
@@ -75,6 +78,12 @@ Tanti strumenti per il PC in un solo programma gratuito per Windows: scheda vide
 - Mostra temperatura, vita rimanente, dati scritti, ore di accensione ed errori di SSD e hard disk.
 - Avvisa solo per un problema vero: temperatura troppo alta, SSD consumato o errori nuovi.
 - Legge e basta: non scrive sui dischi, non fa test e non cambia le loro impostazioni.
+
+### SendLine: invio di file
+- Invia e riceve file, cartelle e testi con i telefoni e i computer che hanno [LocalSend](https://localsend.org), un'app gratuita di altri autori. Su questo PC LocalSend non serve.
+- Funziona nella rete di casa, senza account e senza cloud.
+- Per inviare, trascina i file sull'isola o nella pagina di SendLine e scegli il dispositivo.
+- Niente viene salvato finché non accetti, e i file che hai già non vengono mai sovrascritti.
 
 ### Il resto
 - Temi chiaro, scuro e OLED.
@@ -104,6 +113,8 @@ OneLine parte sempre come amministratore: gli serve per regolare la scheda video
 | Disinstallare un programma e i suoi resti | CleanLine > Programmi |
 | Mostrare o nascondere l'overlay | Alt+Shift+O |
 | Vedere la temperatura del processore | Impostazioni > Sensori > Temperatura del processore |
+| Inviare file al telefono | Apri LocalSend sul telefono, trascina i file sull'isola e scegli il telefono |
+| Ricevere file | Tieni acceso SendLine, invia dall'altro dispositivo, poi Accetta |
 | Aggiornare tutti i programmi | WinGetLine > Aggiorna tutti |
 
 ## Privacy
@@ -112,6 +123,7 @@ OneLine parte sempre come amministratore: gli serve per regolare la scheda video
 - Il diario di TimeLine, le partite e le impostazioni restano sul tuo PC.
 - **NetLine** contatta Cloudflare e Google per il ping, Cloudflare per il test di velocità, ipinfo.io per sapere dove si trova il server del gioco e, quando confronti i DNS, Quad9.
 - **WinGetLine** usa le fonti online di winget.
+- **SendLine** passa i file direttamente da un dispositivo all'altro, cifrati, senza passare da Internet. Mentre è acceso, i dispositivi della tua rete vedono il nome del PC; puoi cambiarlo.
 - **OneLine** cerca aggiornamenti su GitHub una volta al giorno. Si può spegnere.
 - **PawnIO** viene scaricato da GitHub solo se accendi la temperatura del processore.
 
@@ -122,7 +134,8 @@ OneLine cerca una nuova versione una volta al giorno, mai durante un gioco, e no
 - **Scheda video:** i profili nuovi restano in prova per 10 minuti. Dopo un blocco la scheda torna alle impostazioni di fabbrica, e sopra 85 °C le ventole vanno al 100%. Se il driver video si riavvia, il profilo già provato viene riapplicato; al secondo riavvio entro 30 minuti si torna alle impostazioni di fabbrica.
 - **Pulizia:** lavora solo nelle cartelle elencate e salta i file in uso. I file puliti vengono eliminati in modo definitivo.
 - **Resti dei programmi:** i file vanno nel Cestino e delle chiavi di registro si salva prima una copia.
-- **Firewall:** le regole della Modalità Gaming vengono tolte quando smetti di giocare o chiudi OneLine.
+- **File ricevuti:** vengono salvati nella cartella scelta da te, segnati come scaricati da Internet e mai aperti da soli.
+- **Firewall:** le regole della Modalità Gaming vengono tolte quando smetti di giocare o chiudi OneLine. Quella di SendLine viene tolta quando lo spegni o chiudi OneLine.
 
 ## Limiti noti
 
@@ -131,6 +144,7 @@ OneLine cerca una nuova versione una volta al giorno, mai durante un gioco, e no
 - **FPS:** solo DirectX 9–12, non Vulkan o OpenGL.
 - **Temperatura del processore:** provata su un Intel Core i5-14400F. Il supporto per AMD Ryzen non è ancora stato provato.
 - **Salute dei dischi:** alcuni dischi e adattatori USB non danno tutti i dati. Un disco può rompersi senza preavviso: tieni sempre un backup.
+- **SendLine:** i due dispositivi devono essere sulla stessa rete, e le reti per ospiti spesso lo bloccano. Mentre lo usi chiudi LocalSend su questo PC. I dispositivi che chiedono un PIN non sono supportati.
 - **Test di velocità:** consuma dati veri, circa 400 MB a 300 Mb/s, 2 GB a 1 Gb/s e 5 GB a 5 Gb/s.
 
 ## Domande frequenti
@@ -156,6 +170,6 @@ OneLine si può usare e condividere gratis, senza modificarlo. Non è permesso v
 
 Contiene [.NET](https://github.com/dotnet/runtime) e [TraceEvent](https://github.com/microsoft/perfview) (MIT) e due [moduli di PawnIO](https://github.com/namazso/PawnIO.Modules) ([LGPL 2.1 o successiva](Licenza%20LGPL-2.1.txt)). I dettagli sono nell'[elenco dei componenti](Componenti%20di%20terze%20parti.txt).
 
-OneLine è un progetto indipendente, non collegato a NVIDIA, AMD, Intel, Microsoft o alle altre aziende citate. I marchi appartengono ai rispettivi proprietari.
+OneLine è un progetto indipendente, non collegato a NVIDIA, AMD, Intel, Microsoft, LocalSend o alle altre aziende citate. I marchi appartengono ai rispettivi proprietari.
 
 Copyright © 2026 Alessandro Cavallari

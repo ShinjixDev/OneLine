@@ -4,7 +4,7 @@
 
 **English** · [Italiano](README.it.md)
 
-Free all-in-one PC toolkit for Windows: GPU tuning, network monitoring, cleanup, a PC change diary, an in-game overlay, a desktop island, program updates and disk health. Turn off the modules you don't need.
+Free all-in-one PC toolkit for Windows: GPU tuning, network monitoring, cleanup, a PC change diary, an in-game overlay, a desktop island, program updates, disk health and file sharing with nearby devices. Turn off the modules you don't need.
 
 **[Download the latest version](https://github.com/ShinjixDev/OneLine/releases/latest)** · 64-bit Windows 10 (1809 or later) or Windows 11 · English and Italian
 
@@ -19,6 +19,8 @@ Free all-in-one PC toolkit for Windows: GPU tuning, network monitoring, cleanup,
 | <img src="images/en/overline.png" width="410" alt="OverLine with the overlay preview and its options"> | <img src="images/en/dynamicline.png" width="410" alt="The island in three forms: small, with an alert, and open with music"> |
 | **WinGetLine: program updates** | **DiskLine: disk health** |
 | <img src="images/en/wingetline.png" width="410" alt="WinGetLine with the list of programs to update"> | <img src="images/en/diskline.png" width="410" alt="DiskLine with a disk's temperature, life left and data written"> |
+| **SendLine: file sharing** | **Send from the island** |
+| <img src="images/en/sendline.png" width="410" alt="SendLine with two files to send, nearby devices and recent transfers"> | <img src="images/en/isola-file.png" width="410" alt="The island: drop files here, accept a request, choose who to send to"> |
 
 <sub>Screenshots use sample data. Click one to enlarge it.</sub>
 
@@ -64,6 +66,7 @@ Free all-in-one PC toolkit for Windows: GPU tuning, network monitoring, cleanup,
 
 ### DynamicLine: desktop island
 - Shows music controls, volume, a per-app mixer, a timer, battery status and alerts from the other modules.
+- Lets you drop files on it to send them with SendLine, and accept or decline the ones you receive.
 - Hides when a game or video is in full screen.
 
 ### WinGetLine: program updates
@@ -75,6 +78,12 @@ Free all-in-one PC toolkit for Windows: GPU tuning, network monitoring, cleanup,
 - Shows temperature, life left, data written, power-on hours and errors for SSDs and hard drives.
 - Warns you only when there is a real problem, such as overheating, a worn-out SSD or new errors.
 - Only reads from the disks: it never writes to them, runs tests or changes their settings.
+
+### SendLine: file sharing
+- Sends and receives files, folders and text with phones and computers that have [LocalSend](https://localsend.org), a free app by other authors. You don't need LocalSend on this PC.
+- Works on your local network, without accounts or cloud.
+- To send, drag files onto the island or into SendLine's page and choose a device.
+- Nothing is saved until you accept, and existing files are never overwritten.
 
 ### The rest
 - Light, dark and OLED themes.
@@ -104,6 +113,8 @@ OneLine always runs as administrator, because it needs those rights to tune the 
 | Uninstall a program and its leftovers | CleanLine > Programs |
 | Show or hide the overlay | Alt+Shift+O |
 | See the processor temperature | Settings > Sensors > Processor temperature |
+| Send files to a phone | Open LocalSend on the phone, drag the files onto the island and choose the phone |
+| Receive files | Keep SendLine on, send from the other device, then Accept |
 | Update every program | WinGetLine > Update all |
 
 ## Privacy
@@ -112,6 +123,7 @@ OneLine always runs as administrator, because it needs those rights to tune the 
 - TimeLine's diary, game sessions and settings stay on your PC.
 - **NetLine** contacts Cloudflare and Google for ping, Cloudflare for the speed test, ipinfo.io for the location of the game's server and, when comparing DNS servers, Quad9.
 - **WinGetLine** uses winget's online sources.
+- **SendLine** transfers go directly between your devices, encrypted, without going through the Internet. While it is on, devices on your network can see your PC's name; you can change it.
 - **OneLine** checks GitHub for updates once a day; you can turn this off.
 - **PawnIO** is downloaded from GitHub only if you turn on the processor temperature.
 
@@ -122,7 +134,8 @@ OneLine looks for a new version once a day, never during a game, and installs no
 - **GPU:** new profiles go on a 10-minute trial. After a crash the card returns to factory settings, and above 85 °C the fans run at 100%. If the graphics driver resets, your tested profile is applied again; after a second reset within 30 minutes, the card goes back to factory settings.
 - **Cleanup:** it only works in the listed folders and skips files in use. Cleaned files are deleted permanently.
 - **Uninstall leftovers:** files go to the Recycle Bin and registry keys are backed up first.
-- **Firewall:** Gaming Mode's rules are removed when you stop playing or close OneLine.
+- **Received files:** they are saved in the folder you choose, marked as downloaded from the Internet, and never opened automatically.
+- **Firewall:** Gaming Mode's rules are removed when you stop playing or close OneLine. SendLine's rule is removed when you turn it off or close OneLine.
 
 ## Known limits
 
@@ -131,6 +144,7 @@ OneLine looks for a new version once a day, never during a game, and installs no
 - **FPS:** DirectX 9–12 only, not Vulkan or OpenGL.
 - **Processor temperature:** tested on an Intel Core i5-14400F. AMD Ryzen support hasn't been tested yet.
 - **Disk health:** some disks and USB adapters don't provide all the data. A disk can fail without warning, so keep backups.
+- **SendLine:** both devices must be on the same network, and guest networks often block it. Close LocalSend on this PC while you use it. Devices that ask for a PIN aren't supported.
 - **Speed test:** it uses real data, about 400 MB at 300 Mb/s, 2 GB at 1 Gb/s and 5 GB at 5 Gb/s.
 
 ## FAQ
@@ -156,6 +170,6 @@ OneLine is free to use and share unmodified. Selling it, modifying it or publish
 
 It includes [.NET](https://github.com/dotnet/runtime) and [TraceEvent](https://github.com/microsoft/perfview) (MIT), and two [PawnIO modules](https://github.com/namazso/PawnIO.Modules) ([LGPL 2.1 or later](Licenza%20LGPL-2.1.txt)). Details are in the [list of components](Componenti%20di%20terze%20parti.txt).
 
-OneLine is an independent project, not affiliated with NVIDIA, AMD, Intel, Microsoft or the other companies mentioned. Trademarks belong to their owners.
+OneLine is an independent project, not affiliated with NVIDIA, AMD, Intel, Microsoft, LocalSend or the other companies mentioned. Trademarks belong to their owners.
 
 Copyright © 2026 Alessandro Cavallari
