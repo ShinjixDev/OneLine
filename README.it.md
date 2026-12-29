@@ -90,6 +90,7 @@ Tanti strumenti per il PC in un solo programma gratuito per Windows: scheda vide
 - Niente viene salvato finché non accetti, e i file che hai già non vengono mai sovrascritti.
 
 ### Il resto
+- Manuale d'uso incluso, in italiano e in inglese. Il **?** in ogni modulo lo apre al capitolo giusto.
 - Temi chiaro, scuro e OLED.
 - Backup di impostazioni e profili in un solo file.
 - I moduli spenti non consumano nulla.
@@ -108,6 +109,7 @@ OneLine parte sempre come amministratore: gli serve per regolare la scheda video
 
 | Per | Fai così |
 |---|---|
+| Aprire il manuale | Impostazioni generali > Manuale, oppure **?** in alto in ogni modulo |
 | Accendere o spegnere i moduli | Impostazioni generali > Moduli |
 | Avviare OneLine con Windows | Impostazioni generali > Avvio |
 | Creare un profilo per la scheda video | VoltLine > Nuovo profilo, poi Applica |
