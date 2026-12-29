@@ -20,7 +20,7 @@ Free all-in-one PC toolkit for Windows: GPU tuning, network monitoring, cleanup,
 | **WinGetLine: program updates** | **DiskLine: disk health** |
 | <img src="images/en/wingetline.png" width="410" alt="WinGetLine with the list of programs to update"> | <img src="images/en/diskline.png" width="410" alt="DiskLine with a disk's temperature, life left and data written"> |
 | **SendLine: file sharing** | **Send from the island** |
-| <img src="images/en/sendline.png" width="410" alt="SendLine with two files to send, nearby devices and recent transfers"> | <img src="images/en/isola-file.png" width="410" alt="The island: drop files here, accept a request, choose who to send to"> |
+| <img src="images/en/sendline.png" width="410" alt="SendLine with two files to send, favorite devices and recent transfers"> | <img src="images/en/isola-file.png" width="410" alt="The island: drop files here, accept a request, choose who to send to"> |
 
 <sub>Screenshots use sample data. Click one to enlarge it.</sub>
 
@@ -80,7 +80,10 @@ Free all-in-one PC toolkit for Windows: GPU tuning, network monitoring, cleanup,
 - Only reads from the disks: it never writes to them, runs tests or changes their settings.
 
 ### SendLine: file sharing
-- Sends and receives files, folders and text with phones and computers that have [LocalSend](https://localsend.org), a free app by other authors. You don't need LocalSend on this PC.
+- Sends and receives files, folders and text with Android phones that have [SendLine Mobile](https://github.com/ShinjixDev/SendLine-Mobile), our free app, and with phones and computers that have [LocalSend](https://localsend.org), a free app by other authors. You don't need LocalSend on this PC.
+- Marks your favorite devices with a star and checks their identity, not just their name.
+- **Favorites only** ignores every other device on the network and stays hidden from them.
+- Shows a QR code to get SendLine Mobile and another to pair your phone.
 - Works on your local network, without accounts or cloud.
 - To send, drag files onto the island or into SendLine's page and choose a device.
 - Nothing is saved until you accept, and existing files are never overwritten.
@@ -113,7 +116,8 @@ OneLine always runs as administrator, because it needs those rights to tune the 
 | Uninstall a program and its leftovers | CleanLine > Programs |
 | Show or hide the overlay | Alt+Shift+O |
 | See the processor temperature | Settings > Sensors > Processor temperature |
-| Send files to a phone | Open LocalSend on the phone, drag the files onto the island and choose the phone |
+| Pair an Android phone | SendLine > Pair phone, then scan the code with SendLine Mobile |
+| Send files to a phone | Open SendLine Mobile or LocalSend on the phone, drag the files onto the island and choose the phone |
 | Receive files | Keep SendLine on, send from the other device, then Accept |
 | Update every program | WinGetLine > Update all |
 
@@ -123,7 +127,7 @@ OneLine always runs as administrator, because it needs those rights to tune the 
 - TimeLine's diary, game sessions and settings stay on your PC.
 - **NetLine** contacts Cloudflare and Google for ping, Cloudflare for the speed test, ipinfo.io for the location of the game's server and, when comparing DNS servers, Quad9.
 - **WinGetLine** uses winget's online sources.
-- **SendLine** transfers go directly between your devices, encrypted, without going through the Internet. While it is on, devices on your network can see your PC's name; you can change it.
+- **SendLine** transfers go directly between your devices, encrypted, without going through the Internet. While it is on, devices on your network can see your PC's name; you can change it, or turn on "Favorites only" to stay hidden.
 - **OneLine** checks GitHub for updates once a day; you can turn this off.
 - **PawnIO** is downloaded from GitHub only if you turn on the processor temperature.
 
@@ -144,7 +148,7 @@ OneLine looks for a new version once a day, never during a game, and installs no
 - **FPS:** DirectX 9–12 only, not Vulkan or OpenGL.
 - **Processor temperature:** tested on an Intel Core i5-14400F. AMD Ryzen support hasn't been tested yet.
 - **Disk health:** some disks and USB adapters don't provide all the data. A disk can fail without warning, so keep backups.
-- **SendLine:** both devices must be on the same network, and guest networks often block it. Close LocalSend on this PC while you use it. Devices that ask for a PIN aren't supported.
+- **SendLine:** both devices must be on the same network, and guest networks often block it. Close LocalSend on this PC while you use it. Devices that ask for a PIN aren't supported. SendLine Mobile is Android only and receives while it is open.
 - **Speed test:** it uses real data, about 400 MB at 300 Mb/s, 2 GB at 1 Gb/s and 5 GB at 5 Gb/s.
 
 ## FAQ

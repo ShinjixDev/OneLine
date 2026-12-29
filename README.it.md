@@ -20,7 +20,7 @@ Tanti strumenti per il PC in un solo programma gratuito per Windows: scheda vide
 | **WinGetLine: aggiornamenti** | **DiskLine: salute dei dischi** |
 | <img src="images/it/wingetline.png" width="410" alt="WinGetLine con l'elenco dei programmi da aggiornare"> | <img src="images/it/diskline.png" width="410" alt="DiskLine con temperatura, vita rimanente e dati scritti di un disco"> |
 | **SendLine: invio di file** | **Inviare dall'isola** |
-| <img src="images/it/sendline.png" width="410" alt="SendLine con due file da inviare, i dispositivi vicini e gli ultimi trasferimenti"> | <img src="images/it/isola-file.png" width="410" alt="L'isola: lascia qui i file, accetta una richiesta, scegli a chi inviare"> |
+| <img src="images/it/sendline.png" width="410" alt="SendLine con due file da inviare, i dispositivi preferiti e gli ultimi trasferimenti"> | <img src="images/it/isola-file.png" width="410" alt="L'isola: lascia qui i file, accetta una richiesta, scegli a chi inviare"> |
 
 <sub>Le schermate usano dati di esempio. Cliccane una per ingrandirla.</sub>
 
@@ -80,7 +80,10 @@ Tanti strumenti per il PC in un solo programma gratuito per Windows: scheda vide
 - Legge e basta: non scrive sui dischi, non fa test e non cambia le loro impostazioni.
 
 ### SendLine: invio di file
-- Invia e riceve file, cartelle e testi con i telefoni e i computer che hanno [LocalSend](https://localsend.org), un'app gratuita di altri autori. Su questo PC LocalSend non serve.
+- Invia e riceve file, cartelle e testi con i telefoni Android che hanno [SendLine Mobile](https://github.com/ShinjixDev/SendLine-Mobile), la nostra app gratuita, e con i telefoni e i computer che hanno [LocalSend](https://localsend.org), un'app gratuita di altri autori. Su questo PC LocalSend non serve.
+- Segna i dispositivi preferiti con una stella e ne controlla l'identità, non solo il nome.
+- **Solo preferiti** ignora tutti gli altri dispositivi della rete e non si fa trovare da loro.
+- Mostra un codice QR per scaricare SendLine Mobile e un altro per abbinare il telefono.
 - Funziona nella rete di casa, senza account e senza cloud.
 - Per inviare, trascina i file sull'isola o nella pagina di SendLine e scegli il dispositivo.
 - Niente viene salvato finché non accetti, e i file che hai già non vengono mai sovrascritti.
@@ -113,7 +116,8 @@ OneLine parte sempre come amministratore: gli serve per regolare la scheda video
 | Disinstallare un programma e i suoi resti | CleanLine > Programmi |
 | Mostrare o nascondere l'overlay | Alt+Shift+O |
 | Vedere la temperatura del processore | Impostazioni > Sensori > Temperatura del processore |
-| Inviare file al telefono | Apri LocalSend sul telefono, trascina i file sull'isola e scegli il telefono |
+| Abbinare un telefono Android | SendLine > Abbina telefono, poi inquadra il codice con SendLine Mobile |
+| Inviare file al telefono | Apri SendLine Mobile o LocalSend sul telefono, trascina i file sull'isola e scegli il telefono |
 | Ricevere file | Tieni acceso SendLine, invia dall'altro dispositivo, poi Accetta |
 | Aggiornare tutti i programmi | WinGetLine > Aggiorna tutti |
 
@@ -123,7 +127,7 @@ OneLine parte sempre come amministratore: gli serve per regolare la scheda video
 - Il diario di TimeLine, le partite e le impostazioni restano sul tuo PC.
 - **NetLine** contatta Cloudflare e Google per il ping, Cloudflare per il test di velocità, ipinfo.io per sapere dove si trova il server del gioco e, quando confronti i DNS, Quad9.
 - **WinGetLine** usa le fonti online di winget.
-- **SendLine** passa i file direttamente da un dispositivo all'altro, cifrati, senza passare da Internet. Mentre è acceso, i dispositivi della tua rete vedono il nome del PC; puoi cambiarlo.
+- **SendLine** passa i file direttamente da un dispositivo all'altro, cifrati, senza passare da Internet. Mentre è acceso, i dispositivi della tua rete vedono il nome del PC; puoi cambiarlo, oppure accendere "Solo preferiti" per non farti trovare.
 - **OneLine** cerca aggiornamenti su GitHub una volta al giorno. Si può spegnere.
 - **PawnIO** viene scaricato da GitHub solo se accendi la temperatura del processore.
 
@@ -144,7 +148,7 @@ OneLine cerca una nuova versione una volta al giorno, mai durante un gioco, e no
 - **FPS:** solo DirectX 9–12, non Vulkan o OpenGL.
 - **Temperatura del processore:** provata su un Intel Core i5-14400F. Il supporto per AMD Ryzen non è ancora stato provato.
 - **Salute dei dischi:** alcuni dischi e adattatori USB non danno tutti i dati. Un disco può rompersi senza preavviso: tieni sempre un backup.
-- **SendLine:** i due dispositivi devono essere sulla stessa rete, e le reti per ospiti spesso lo bloccano. Mentre lo usi chiudi LocalSend su questo PC. I dispositivi che chiedono un PIN non sono supportati.
+- **SendLine:** i due dispositivi devono essere sulla stessa rete, e le reti per ospiti spesso lo bloccano. Mentre lo usi chiudi LocalSend su questo PC. I dispositivi che chiedono un PIN non sono supportati. SendLine Mobile è solo per Android e riceve mentre è aperta.
 - **Test di velocità:** consuma dati veri, circa 400 MB a 300 Mb/s, 2 GB a 1 Gb/s e 5 GB a 5 Gb/s.
 
 ## Domande frequenti
