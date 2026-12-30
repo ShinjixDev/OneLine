@@ -55,7 +55,8 @@ Tanti strumenti per il PC in un solo programma gratuito per Windows: scheda vide
 
 ### TimeLine: cosa è cambiato nel PC
 - Tiene un diario locale di programmi installati, aggiornati e tolti, driver, aggiornamenti di Windows, avvio automatico, blocchi e schermate blu.
-- Registra FPS, temperatura della scheda video e scatti di ogni partita a schermo intero.
+- Registra FPS, temperatura della scheda video e scatti di ogni partita a schermo intero di almeno 5 minuti.
+- Quando chiudi il gioco mostra un breve riepilogo sull'isola: durata, FPS, temperatura e scatti.
 - Ti avvisa quando un gioco perde FPS e indica il cambiamento che può spiegarlo. Gli scatti vengono solo contati.
 
 ### OverLine: overlay nei giochi
@@ -92,7 +93,7 @@ Tanti strumenti per il PC in un solo programma gratuito per Windows: scheda vide
 ### Il resto
 - Manuale d'uso incluso, in italiano e in inglese. Il **?** in ogni modulo lo apre al capitolo giusto.
 - Temi chiaro, scuro e OLED.
-- Backup di impostazioni e profili in un solo file.
+- Backup di impostazioni e profili in un solo file, a mano o da solo una volta a settimana in una cartella scelta da te.
 - I moduli spenti non consumano nulla.
 
 ## Installare
@@ -111,6 +112,7 @@ OneLine parte sempre come amministratore: gli serve per regolare la scheda video
 |---|---|
 | Aprire il manuale | Impostazioni generali > Manuale, oppure **?** in alto in ogni modulo |
 | Accendere o spegnere i moduli | Impostazioni generali > Moduli |
+| Salvare le impostazioni ogni settimana | Impostazioni generali > Backup > Seleziona una cartella |
 | Avviare OneLine con Windows | Impostazioni generali > Avvio |
 | Creare un profilo per la scheda video | VoltLine > Nuovo profilo, poi Applica |
 | Cambiare profilo con un gioco | VoltLine > ⚙ > Giochi |

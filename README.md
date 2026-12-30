@@ -55,7 +55,8 @@ Free all-in-one PC toolkit for Windows: GPU tuning, network monitoring, cleanup,
 
 ### TimeLine: what changed on your PC
 - Keeps a local diary of installed, updated and removed programs, drivers, Windows updates, startup changes, crashes and blue screens.
-- Records FPS, GPU temperature and stutters for each full-screen game session.
+- Records FPS, GPU temperature and stutters for each full-screen game session of at least 5 minutes.
+- When you close the game, shows a short recap on the island: play time, FPS, temperature and stutters.
 - Tells you when a game's FPS drop and points to a change that may explain it. Stutters are only counted.
 
 ### OverLine: in-game overlay
@@ -92,7 +93,7 @@ Free all-in-one PC toolkit for Windows: GPU tuning, network monitoring, cleanup,
 ### The rest
 - User manual included, in English and Italian. The **?** in each module opens it at the right chapter.
 - Light, dark and OLED themes.
-- Backup of settings and profiles in a single file.
+- Backup of settings and profiles in a single file, by hand or automatically once a week in a folder you choose.
 - Modules you turn off use no resources.
 
 ## Install
@@ -111,6 +112,7 @@ OneLine always runs as administrator, because it needs those rights to tune the 
 |---|---|
 | Open the manual | General settings > Manual, or **?** at the top of each module |
 | Turn modules on or off | General settings > Modules |
+| Back up your settings every week | General settings > Backup > Choose a folder |
 | Start OneLine with Windows | General settings > Startup |
 | Create a GPU profile | VoltLine > New profile, then Apply |
 | Switch profile with a game | VoltLine > ⚙ > Games |
