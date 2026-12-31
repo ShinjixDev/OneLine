@@ -93,6 +93,7 @@ Free all-in-one PC toolkit for Windows: GPU tuning, network monitoring, cleanup,
 ### The rest
 - User manual included, in English and Italian. The **?** in each module opens it at the right chapter.
 - Light, dark and OLED themes.
+- Put the modules in the order you like, in the sidebar and on Home.
 - Backup of settings and profiles in a single file, by hand or automatically once a week in a folder you choose.
 - Modules you turn off use no resources.
 
@@ -112,6 +113,7 @@ OneLine always runs as administrator, because it needs those rights to tune the 
 |---|---|
 | Open the manual | General settings > Manual, or **?** at the top of each module |
 | Turn modules on or off | General settings > Modules |
+| Change the order of the modules | General settings > Modules > Reorder |
 | Back up your settings every week | General settings > Backup > Choose a folder |
 | Start OneLine with Windows | General settings > Startup |
 | Create a GPU profile | VoltLine > New profile, then Apply |
