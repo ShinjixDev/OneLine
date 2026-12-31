@@ -103,7 +103,17 @@ Free all-in-one PC toolkit for Windows: GPU tuning, network monitoring, cleanup,
 2. Run it. The installer isn't digitally signed for Windows, so SmartScreen may show a warning: choose **More info**, then **Run anyway**.
 3. On first start, choose which modules to use. You can change them later in General settings.
 
-`OneLine-update.json` is used by the automatic updates: you don't need to download it. The SHA-256 of the installer is in the notes of each release.
+`OneLine-update.json` is used by the automatic updates: you don't need to download it. The SHA-256 of each download is in the notes of its release.
+
+### Portable version
+
+Prefer a USB drive, or don't want to install anything? Download `OneLine-Portable-<version>.zip` from the same page, extract the whole zip and open `OneLine.exe`.
+
+- Your data stays in the `Dati` folder next to the program, separate for each PC: an overclock made on one PC is never applied to another.
+- The X closes it completely. If a module is still working, it asks first.
+- It doesn't start with Windows, has no scheduled cleanup and doesn't install PawnIO.
+- It tells you about new versions, but you update it by hand: replace the files and keep the `Dati` folder.
+- Close the installed OneLine first, if you have it on the same PC. Keep the portable one in a folder only you can change, because it runs as administrator.
 
 OneLine always runs as administrator, because it needs those rights to tune the card, read FPS and change the DNS. To remove it, use **Settings > Apps** in Windows.
 
@@ -140,7 +150,7 @@ OneLine always runs as administrator, because it needs those rights to tune the 
 
 ## Updates and safety
 
-OneLine looks for a new version once a day, never during a game, and installs nothing until you click. Before installing, it checks that the update is signed by the author and that the file matches.
+OneLine looks for a new version once a day, never during a game, and installs nothing until you click. Before installing, it checks that the update is signed by the author and that the file matches. The portable version only opens the download page.
 
 - **GPU:** new profiles go on a 10-minute trial. After a crash the card returns to factory settings, and above 85 °C the fans run at 100%. If the graphics driver resets, your tested profile is applied again; after a second reset within 30 minutes, the card goes back to factory settings.
 - **Cleanup:** it only works in the listed folders and skips files in use. Cleaned files are deleted permanently.
@@ -173,7 +183,7 @@ A free [driver](https://pawnio.eu) by another author that gives access to the pr
 [Report it](https://github.com/ShinjixDev/OneLine/issues) with your OneLine and Windows versions and your graphics card. In General settings, **Open the data folder** takes you to `errori.log`, if there is one: it helps find the cause. Read it before sharing it, because it can contain folder names from your PC.
 
 **Where is the source code?**
-OneLine isn't open source: only the installer is published here.
+OneLine isn't open source: only the installer and the portable version are published here.
 
 ## Licence and third-party components
 

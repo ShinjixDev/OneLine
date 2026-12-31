@@ -103,7 +103,17 @@ Tanti strumenti per il PC in un solo programma gratuito per Windows: scheda vide
 2. Aprilo. Il setup non ha una firma digitale per Windows, quindi SmartScreen può mostrare un avviso: scegli **Ulteriori informazioni**, poi **Esegui comunque**.
 3. Al primo avvio scegli quali moduli usare. Puoi cambiare idea dalle Impostazioni generali.
 
-`OneLine-update.json` serve agli aggiornamenti automatici: non occorre scaricarlo. Lo SHA-256 del setup è nelle note di ogni versione.
+`OneLine-update.json` serve agli aggiornamenti automatici: non occorre scaricarlo. Lo SHA-256 di ogni file è nelle note della sua versione.
+
+### Versione portable
+
+Preferisci una chiavetta, o non vuoi installare niente? Dalla stessa pagina scarica `OneLine-Portable-<versione>.zip`, estrai tutto lo zip e apri `OneLine.exe`.
+
+- I tuoi dati restano nella cartella `Dati`, accanto al programma, separati per ogni PC: un overclock fatto su un PC non viene mai applicato a un altro.
+- La X la chiude del tutto. Se un modulo sta ancora lavorando, prima te lo chiede.
+- Non parte con Windows, non fa la pulizia programmata e non installa PawnIO.
+- Ti avvisa delle nuove versioni, ma si aggiorna a mano: sostituisci i file e tieni la cartella `Dati`.
+- Se sullo stesso PC hai la OneLine installata, chiudila prima. Tieni la portable in una cartella che puoi cambiare solo tu, perché gira da amministratore.
 
 OneLine parte sempre come amministratore: gli serve per regolare la scheda video, leggere gli FPS e cambiare i DNS. Per toglierlo usa **Impostazioni > App** di Windows.
 
@@ -140,7 +150,7 @@ OneLine parte sempre come amministratore: gli serve per regolare la scheda video
 
 ## Aggiornamenti e sicurezza
 
-OneLine cerca una nuova versione una volta al giorno, mai durante un gioco, e non installa niente senza un tuo clic. Prima di installare controlla che l'aggiornamento sia firmato dall'autore e che il file corrisponda.
+OneLine cerca una nuova versione una volta al giorno, mai durante un gioco, e non installa niente senza un tuo clic. Prima di installare controlla che l'aggiornamento sia firmato dall'autore e che il file corrisponda. La versione portable apre soltanto la pagina da cui scaricarla.
 
 - **Scheda video:** i profili nuovi restano in prova per 10 minuti. Dopo un blocco la scheda torna alle impostazioni di fabbrica, e sopra 85 °C le ventole vanno al 100%. Se il driver video si riavvia, il profilo già provato viene riapplicato; al secondo riavvio entro 30 minuti si torna alle impostazioni di fabbrica.
 - **Pulizia:** lavora solo nelle cartelle elencate e salta i file in uso. I file puliti vengono eliminati in modo definitivo.
@@ -173,7 +183,7 @@ Un [driver](https://pawnio.eu) gratuito di un altro autore che permette di legge
 [Segnalalo](https://github.com/ShinjixDev/OneLine/issues) indicando la versione di OneLine, quella di Windows e la scheda video. Nelle Impostazioni generali, **Apri la cartella dei dati** ti porta a `errori.log`, se c'è: aiuta a trovare la causa. Leggilo prima di condividerlo, perché può contenere nomi di cartelle del tuo PC.
 
 **Dov'è il codice sorgente?**
-OneLine non è open source: qui c'è solo il setup.
+OneLine non è open source: qui ci sono solo il setup e la versione portable.
 
 ## Licenza e componenti di terze parti
 
